@@ -16,12 +16,12 @@ jobs:
     name: maven ${{ matrix.maven }}
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           submodules: true
           fetch-depth: 0
       - name: Set up JDK 11 and maven for running tests
-        uses: s4u/setup-maven-action@v1.18.0
+        uses: s4u/setup-maven-action@4f7fb9d9675e899ca81c6161dadbba0189a4ebb1 # v1.18.0
         with:
           java-version: 11
           distribution: 'temurin'
